@@ -1,0 +1,42 @@
+{
+  "agent_name": "Studio Coordinator",
+  "agent_id": "69ccdd01850bf387b82fa8a3",
+  "description": "Coordinates research and content generation for AI Studio. Routes user requests to research sub-agent and content generator, then aggregates into final deliverable.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "title": "string",
+    "content_type": "string",
+    "content": "string",
+    "sections": [
+      {
+        "heading": "string",
+        "body": "string"
+      }
+    ],
+    "research_summary": "string",
+    "word_count": "number"
+  },
+  "example_response": {
+    "title": "sample string",
+    "content_type": "sample string",
+    "content": "sample string",
+    "sections": [
+      {
+        "heading": "sample string",
+        "body": "sample string"
+      }
+    ],
+    "research_summary": "sample string",
+    "word_count": 0
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

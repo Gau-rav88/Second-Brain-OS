@@ -1,0 +1,50 @@
+{
+  "agent_name": "Execution Planner Agent",
+  "agent_id": "69ccdcea819e9badc13ccebf",
+  "description": "Converts user goals into structured execution plans with milestones, prioritized micro-tasks, energy levels, and time estimates.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "plan_title": "string",
+    "summary": "string",
+    "milestones": [
+      {
+        "title": "string",
+        "description": "string",
+        "order": "number",
+        "tasks": [
+          {
+            "title": "string",
+            "description": "string",
+            "priority": "string",
+            "energy_level": "string",
+            "time_estimate": "number",
+            "order": "number"
+          }
+        ]
+      }
+    ]
+  },
+  "example_response": {
+    "plan_title": "Launch MVP",
+    "summary": "A structured plan to launch the MVP in 4 weeks",
+    "milestones": [
+      {
+        "title": "Define Requirements",
+        "description": "Gather and document all requirements",
+        "order": 1,
+        "tasks": [
+          {
+            "title": "Write user stories",
+            "description": "Document 10 core user stories",
+            "priority": "high",
+            "energy_level": "high",
+            "time_estimate": 60,
+            "order": 1
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "agent_name": "Reflection Agent",
+  "agent_id": "69ccdceb75235fea759ef3fe",
+  "description": "Collects post-task feedback, analyzes execution patterns, and suggests improvements to future plans and scheduling.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "analysis": "string",
+    "patterns_identified": ["string"],
+    "improvements": [
+      {
+        "area": "string",
+        "suggestion": "string"
+      }
+    ],
+    "encouragement": "string",
+    "adjusted_estimates": {
+      "time_accuracy": "string",
+      "energy_match": "string"
+    }
+  },
+  "example_response": {
+    "analysis": "Task completed efficiently",
+    "patterns_identified": ["Works best in morning"],
+    "improvements": [
+      {
+        "area": "Time estimation",
+        "suggestion": "Add 20% buffer"
+      }
+    ],
+    "encouragement": "Great consistency!",
+    "adjusted_estimates": {
+      "time_accuracy": "Underestimated by 15%",
+      "energy_match": "Good match"
+    }
+  }
+}

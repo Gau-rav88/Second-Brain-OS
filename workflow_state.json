@@ -1,0 +1,82 @@
+{
+  "app_name": "second_brain_os",
+  "agents": {
+    "execution_planner": {
+      "agent_id": "69ccdcea819e9badc13ccebf",
+      "name": "Execution Planner Agent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-6"
+    },
+    "stuck_coach": {
+      "agent_id": "69ccdceb75235fea759ef3fc",
+      "name": "Stuck Coach Agent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-6"
+    },
+    "studio_research": {
+      "agent_id": "69ccdceb96a2f8ecfb5d1359",
+      "name": "Studio Research Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "studio_content": {
+      "agent_id": "69ccdceb96a2f8ecfb5d135b",
+      "name": "Studio Content Generator",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "file_output": true
+    },
+    "studio_coordinator": {
+      "agent_id": "69ccdd01850bf387b82fa8a3",
+      "name": "Studio Coordinator",
+      "provider": "openai",
+      "model": "gpt-5.1",
+      "file_output": true,
+      "managed_agents": [
+        "69ccdceb96a2f8ecfb5d1359",
+        "69ccdceb96a2f8ecfb5d135b"
+      ]
+    },
+    "knowledge_qa": {
+      "agent_id": "69ccdd0296a2f8ecfb5d135f",
+      "name": "Knowledge Q&A Agent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-6",
+      "has_knowledge_base": true
+    },
+    "reflection_agent": {
+      "agent_id": "69ccdceb75235fea759ef3fe",
+      "name": "Reflection Agent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-6"
+    },
+    "meeting_agent": {
+      "agent_id": "69ccdcecf1edc52a32fa950c",
+      "name": "Meeting Agent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-6"
+    }
+  },
+  "knowledge_base": {
+    "rag_id": "69ccdc996523efe1a71f2564",
+    "rag_name": "secondbrainkbrpsg",
+    "linked_agent": "69ccdd0296a2f8ecfb5d135f"
+  },
+  "database": {
+    "schema_designed": true,
+    "provisioned": false,
+    "provision_error": "Too many users, maximum allowed 1000",
+    "db_name": "app_second_brain_os",
+    "collections": [
+      "workspaces",
+      "goals",
+      "plans",
+      "tasks",
+      "task_logs",
+      "focus_sessions",
+      "execution_scores",
+      "studio_outputs",
+      "meetings"
+    ]
+  }
+}

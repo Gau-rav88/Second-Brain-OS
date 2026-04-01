@@ -1,0 +1,32 @@
+{
+  "agent_name": "Studio Content Generator",
+  "agent_id": "69ccdceb96a2f8ecfb5d135b",
+  "description": "Produces final content (reports, presentation outlines, summaries) based on research findings and user instructions.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "title": "string",
+    "content_type": "string",
+    "content": "string",
+    "sections": [
+      {
+        "heading": "string",
+        "body": "string"
+      }
+    ],
+    "word_count": "number"
+  },
+  "example_response": {
+    "title": "Quarterly Report",
+    "content_type": "report",
+    "content": "Full report content here...",
+    "sections": [
+      {
+        "heading": "Executive Summary",
+        "body": "Key highlights..."
+      }
+    ],
+    "word_count": 1500
+  }
+}

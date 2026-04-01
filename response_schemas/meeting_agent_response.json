@@ -1,0 +1,36 @@
+{
+  "agent_name": "Meeting Agent",
+  "agent_id": "69ccdcecf1edc52a32fa950c",
+  "description": "Processes meeting transcripts to extract structured summaries, key decisions, and action items.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": "string",
+    "key_decisions": ["string"],
+    "action_items": [
+      {
+        "title": "string",
+        "owner": "string",
+        "deadline": "string",
+        "priority": "string"
+      }
+    ],
+    "follow_ups": ["string"],
+    "meeting_duration_indicator": "string"
+  },
+  "example_response": {
+    "summary": "Discussed Q2 roadmap and deadlines",
+    "key_decisions": ["Launch date set to March 15"],
+    "action_items": [
+      {
+        "title": "Prepare launch checklist",
+        "owner": "John",
+        "deadline": "March 10",
+        "priority": "high"
+      }
+    ],
+    "follow_ups": ["Schedule design review"],
+    "meeting_duration_indicator": "30 minutes"
+  }
+}

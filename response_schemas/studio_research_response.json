@@ -1,0 +1,32 @@
+{
+  "agent_name": "Studio Research Agent",
+  "agent_id": "69ccdceb96a2f8ecfb5d1359",
+  "description": "Searches the web for relevant information, data points, and references needed to produce content deliverables.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "topic": "string",
+    "key_findings": [
+      {
+        "finding": "string",
+        "source": "string",
+        "relevance": "string"
+      }
+    ],
+    "summary": "string",
+    "recommended_sections": ["string"]
+  },
+  "example_response": {
+    "topic": "AI in Education",
+    "key_findings": [
+      {
+        "finding": "AI tutoring improves outcomes by 30%",
+        "source": "Stanford Research 2024",
+        "relevance": "high"
+      }
+    ],
+    "summary": "AI is transforming educational outcomes",
+    "recommended_sections": ["Overview", "Key Benefits", "Challenges"]
+  }
+}

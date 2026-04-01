@@ -1,0 +1,44 @@
+{
+  "agent_name": "Stuck Coach Agent",
+  "agent_id": "69ccdceb75235fea759ef3fc",
+  "description": "Analyzes current task context, identifies blockers, suggests next best action, and provides accountability coaching.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "blocker_type": "string",
+    "analysis": "string",
+    "suggestions": [
+      {
+        "action": "string",
+        "reasoning": "string"
+      }
+    ],
+    "motivation_message": "string",
+    "should_break_task": "boolean",
+    "subtasks": [
+      {
+        "title": "string",
+        "time_estimate": "number"
+      }
+    ]
+  },
+  "example_response": {
+    "blocker_type": "overwhelm",
+    "analysis": "The task scope is too broad",
+    "suggestions": [
+      {
+        "action": "Break into 3 subtasks",
+        "reasoning": "Smaller tasks are easier to start"
+      }
+    ],
+    "motivation_message": "You've got this!",
+    "should_break_task": true,
+    "subtasks": [
+      {
+        "title": "Research options",
+        "time_estimate": 30
+      }
+    ]
+  }
+}

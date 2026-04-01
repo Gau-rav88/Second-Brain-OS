@@ -1,0 +1,34 @@
+{
+  "agent_name": "Knowledge Q&A Agent",
+  "agent_id": "69ccdd0296a2f8ecfb5d135f",
+  "description": "Answers user questions grounded in uploaded documents using RAG retrieval. Returns cited, contextual answers.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "answer": "string",
+    "citations": [
+      {
+        "text": "string",
+        "source": "string"
+      }
+    ],
+    "confidence": "string",
+    "follow_up_questions": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "answer": "sample string",
+    "citations": [
+      {
+        "text": "sample string",
+        "source": "sample string"
+      }
+    ],
+    "confidence": "sample string",
+    "follow_up_questions": [
+      "sample string"
+    ]
+  }
+}
